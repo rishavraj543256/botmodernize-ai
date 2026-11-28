@@ -145,7 +145,7 @@ function App() {
             <article><h3>Original VBA</h3><pre>{String(current.source)}</pre></article>
             <article><h3>Translated Python</h3><pre>{String(current.generated)}</pre></article>
             <div className="actions">
-              <button className="quiet" disabled={disabled} onClick={() => void run("Downloading source workbook", () => download("artifacts/source", "source.xlsx"))}>Download source</button>
+              <button className="quiet" disabled={disabled} onClick={() => void run("Downloading VBA source", () => download("artifacts/source", "legacy.bas"))}>Download VBA source</button>
               <button className="quiet" disabled={disabled} onClick={() => void run("Downloading generated code", () => download("artifacts/generated", "generated.py"))}>Download generated code</button>
               <button onClick={() => setStage("Validation")}>Review validation</button>
             </div>
