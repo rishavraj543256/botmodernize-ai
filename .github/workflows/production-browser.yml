@@ -1,0 +1,17 @@
+name: Production browser verification
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  demo:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: npm install --prefix ./browser-test playwright@1.55.1
+      - run: ./browser-test/node_modules/.bin/playwright install --with-deps chromium
+      - run: node scripts/verify-production.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: botmodernize-production-evidence
+          path: production-evidence/
