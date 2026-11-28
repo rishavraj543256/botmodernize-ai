@@ -39,3 +39,11 @@ All three runs had zero mismatches. See [raw measurements](benchmark-results.jso
 ## Scope limits
 
 The compiler covers the two original demonstration rules. Static workbook inspection and standalone text VBA analysis do not imply formula evaluation, XLSM macro extraction, support for general VBA, or verified legacy runtime equivalence. Persistent scheduling, enterprise identity integration and local LLM inference are not implemented.
+# Production API verification
+
+- [FastAPI documentation](https://botmodernize-ai.onrender.com/docs)
+- [Readiness and Alembic revision](https://botmodernize-ai.onrender.com/ready)
+- [Passing engineering CI](https://github.com/rishavraj543256/botmodernize-ai/actions/runs/46106741239)
+
+The deployed API returned readiness at revision `0001_demo`. A synthetic production run verified cross-session access denial, approval and execution blocking after deliberate mismatches, clean revalidation, approval, idempotent execution, persisted read-back, and a valid evidence ZIP. Revalidation invalidated approval and blocked execution and package download until a new approval.
+
