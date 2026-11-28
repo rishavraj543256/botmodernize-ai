@@ -1,0 +1,11 @@
+{
+  "python": "3.14.3",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 142 Stepping 11, GenuineIntel",
+  "methodology": "Single local run with tracemalloc active; measures Decimal transformation and independently authored synthetic parity comparison, excluding workbook IO and input fixture generation.",
+  "results": [
+    {"rows": 1000, "transform_seconds": 0.0315, "parity_seconds": 0.056, "peak_python_bytes": 380359, "mismatches": 0},
+    {"rows": 10000, "transform_seconds": 0.4472, "parity_seconds": 0.6063, "peak_python_bytes": 3905591, "mismatches": 0},
+    {"rows": 100000, "transform_seconds": 3.2702, "parity_seconds": 7.0173, "peak_python_bytes": 41948943, "mismatches": 0}
+  ]
+}
