@@ -39,11 +39,19 @@ All three runs had zero mismatches. See [raw measurements](benchmark-results.jso
 ## Scope limits
 
 The compiler covers the two original demonstration rules. Static workbook inspection and standalone text VBA analysis do not imply formula evaluation, XLSM macro extraction, support for general VBA, or verified legacy runtime equivalence. Persistent scheduling, enterprise identity integration and local LLM inference are not implemented.
-# Production API verification
+## Production demo and verification
 
+- [Live workbench](https://botmodernize-ai-rishavraj.netlify.app/)
 - [FastAPI documentation](https://botmodernize-ai.onrender.com/docs)
 - [Readiness and Alembic revision](https://botmodernize-ai.onrender.com/ready)
-- [Passing engineering CI](https://github.com/rishavraj543256/botmodernize-ai/actions/runs/46106741239)
+- [Passing engineering CI](https://github.com/rishavraj543256/botmodernize-ai/actions/runs/46107688637)
+- [Passing production Chromium verification](https://github.com/rishavraj543256/botmodernize-ai/actions/runs/46107708114)
 
 The deployed API returned readiness at revision `0001_demo`. A synthetic production run verified cross-session access denial, approval and execution blocking after deliberate mismatches, clean revalidation, approval, idempotent execution, persisted read-back, and a valid evidence ZIP. Revalidation invalidated approval and blocked execution and package download until a new approval.
+
+Chromium completed assessment, mismatch injection, clean validation, approval, execution and the ZIP download on Netlify. The workbench also passed the horizontal overflow check at 390 CSS pixels.
+
+![Executed migration in the production workbench](docs/screenshots/execution.jpg)
+
+[Assessment](docs/screenshots/assessment.jpg) · [Deliberate mismatch](docs/screenshots/mismatch.jpg) · [Mobile workbench](docs/screenshots/mobile.jpg)
 
