@@ -22,6 +22,10 @@ story = [
     Paragraph("EXECUTIVE PRODUCT OVERVIEW", styles["tag"]), Spacer(1, 12),
     Paragraph("BotModernize AI", styles["title"]), Spacer(1, 7),
     Paragraph("Verifiable migration for supported Excel and VBA automations", styles["subtitle"]),
+    Spacer(1, 8),
+    Paragraph('<link href="https://botmodernize-ai-rishavraj.netlify.app/" color="#12634E">Live workbench</link> · '
+              '<link href="https://botmodernize-ai.onrender.com/docs" color="#12634E">API documentation</link>',
+              styles["body"]),
 ]
 for title, body in (
     ("The operational problem",
